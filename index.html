@@ -24,19 +24,23 @@
 <nav class="lang"><a href="#ko" lang="ko">한국어</a> · <a href="#en" lang="en">English</a> · <a href="#ja" lang="ja">日本語</a></nav>
 <section id="ko" lang="ko">
 <h1>FoodDday 개인정보처리방침</h1>
-<p>시행일: 2026년 12월 5일</p>
+<p>시행일: 2026년 12월 14일</p>
 
-<div class="box">FoodDday는 냉장고 속 재료와 기록을 사용자의 기기 안에만 저장해요. 개발자는 사용자의 재료 데이터를 받거나 보관하지 않아요. 광고를 보여 주기 위해 Google이 광고 SDK로 일부 정보를 직접 수집해요.</div>
+<div class="box">FoodDday는 냉장고 속 재료와 기록을 사용자의 기기 안에만 저장해요. 개발자는 사용자의 재료 데이터를 받거나 보관하지 않아요. 광고를 보여 주기 위해 Google이 광고 SDK로 일부 정보를 직접 수집해요. 바코드로 제품을 찾을 때는 앱에 든 제품 목록에 없는 경우에만 바코드 번호를 Open Food Facts에 보내요.</div>
 
 <h2>1. 앱이 저장하는 정보</h2>
 <p>재료 이름, 보관 위치, 날짜, 개수, 메모, 다 먹음과 버림 기록, 앱 설정, 직접 그린 아이콘은 사용자의 기기 안(앱 저장 공간)에만 저장돼요. 백업 파일도 기기 안이나 사용자가 고른 위치(예: iCloud Drive)에만 만들어져요. 개발자 서버로 보내지 않아요. 회원가입이나 로그인도 없어요.</p>
 
-<h2>2. 광고와 광고 SDK</h2>
+<h2>2. 카메라와 바코드 찾기</h2>
+<p>재료를 추가할 때 카메라로 바코드나 포장의 글자를 읽을 수 있어요. 카메라 화면과 읽은 글자는 기기 안에서만 처리하고, 사진을 저장하거나 보내지 않아요. 카메라 권한은 iOS 설정에서 언제든 끌 수 있고, 꺼도 이름과 바코드 번호를 직접 적어 쓸 수 있어요.</p>
+<p>바코드를 찍으면 먼저 앱 안에 든 제품 목록(식품의약품안전처 공공데이터)과 기기에 기억해 둔 바코드에서 찾아요. 여기에 없는 제품만 바코드 번호를 Open Food Facts(공개 식품 데이터베이스)에 보내 제품 이름과 분류를 받아 와요. 이때 바코드 번호 말고 재료 기록이나 계정 정보는 보내지 않아요. 찾은 제품 정보는 기기 안에만 기억해요.</p>
+
+<h2>3. 광고와 광고 SDK</h2>
 <p>FoodDday는 무료로 쓰는 대신 Google AdMob(Google Mobile Ads SDK)으로 광고를 보여 줘요. 광고를 보여 주고 성과를 측정하기 위해 Google이 기기 식별자, 대략적인 위치(IP 주소로 추정), 광고와의 상호 작용, 진단 정보를 직접 수집할 수 있어요. 개발자는 이 정보를 받지 않고, 개인을 알아볼 수 없는 광고 통계만 봐요.</p>
 <p>광고 식별자(IDFA)는 사용자가 "추적 허용"을 고른 경우에만 쓰여요. 허용하지 않으면 맞춤 광고 대신 일반 광고가 나오고, 앱의 모든 기능은 그대로 쓸 수 있어요.</p>
 <p>Google의 데이터 처리 방식은 <a href="https://policies.google.com/technologies/partner-sites">Google 파트너 사이트 정책</a>과 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>에서 볼 수 있어요. 영국처럼 법으로 동의가 필요한 지역에서는 앱이 광고 동의 창을 보여 주고, 설정의 "광고 개인정보 설정"에서 언제든 바꿀 수 있어요.</p>
 
-<h2>3. 개인정보의 국외 이전</h2>
+<h2>4. 개인정보의 국외 이전</h2>
 <p>광고를 보여 주는 과정에서 아래 정보가 해외로 전송돼요.</p>
 <table>
 <tr><th>받는 곳</th><td>Google LLC (문의: <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>의 문의 안내)</td></tr>
@@ -47,45 +51,59 @@
 <tr><th>보유 기간</th><td>Google 개인정보처리방침에 따름</td></tr>
 <tr><th>거부 방법과 영향</th><td>추적 허용을 하지 않거나 iOS 설정에서 끄면 광고 식별자는 보내지 않아요. 동의가 필요한 지역에서는 "광고 개인정보 설정"에서 거부할 수 있어요. 거부해도 일반 광고는 나오고, 앱 기능은 모두 쓸 수 있어요.</td></tr>
 </table>
+<p>바코드로 제품을 찾을 때(앱 안 목록에 없는 경우만) 아래 정보가 해외로 전송돼요.</p>
+<table>
+<tr><th>받는 곳</th><td>Open Food Facts (<a href="https://world.openfoodfacts.org/privacy">Open Food Facts 개인정보처리방침</a>)</td></tr>
+<tr><th>나라</th><td>프랑스</td></tr>
+<tr><th>보내는 때와 방법</th><td>사용자가 바코드를 찍었는데 앱 안 목록에 없을 때 인터넷으로 전송</td></tr>
+<tr><th>항목</th><td>바코드 번호, 인터넷 통신에 필요한 IP 주소</td></tr>
+<tr><th>목적</th><td>제품 이름과 분류 찾기</td></tr>
+<tr><th>보유 기간</th><td>Open Food Facts 개인정보처리방침에 따름</td></tr>
+<tr><th>거부 방법과 영향</th><td>바코드 찍기를 쓰지 않거나 포장 글자 찍기, 직접 적기로 넣으면 보내지 않아요. 앱 기능은 모두 쓸 수 있어요.</td></tr>
+</table>
 
-<h2>4. 앱 내 구매</h2>
+<h2>5. 앱 내 구매</h2>
 <p>지금은 앱 안에서 파는 상품이 없어요. 나중에 생기면 Apple의 App Store 결제로 처리되고, 이 방침에 함께 알려 드려요.</p>
 
-<h2>5. 알림과 권한</h2>
+<h2>6. 알림과 권한</h2>
 <p>알림은 기기 안에서 예약되는 로컬 알림이에요. 알림과 추적 허용 여부는 iOS 설정에서 언제든 바꿀 수 있어요 (추적: 설정 &gt; 개인정보 보호 및 보안 &gt; 추적).</p>
 
-<h2>6. 아동</h2>
+<h2>7. 아동</h2>
 <p>FoodDday는 아동을 대상으로 하지 않으며, 아동의 개인정보를 일부러 수집하지 않아요.</p>
 
-<h2>7. 보관 기간과 파기</h2>
+<h2>8. 보관 기간과 파기</h2>
 <p>앱 데이터는 사용자의 기기 안에만 있어서 개발자가 보관하거나 파기할 정보가 없어요. 앱을 삭제하면 기기 안에 저장된 모든 데이터가 함께 지워지고, 따로 만든 백업 파일은 사용자가 직접 지울 수 있어요. 문의 메일로 받은 정보는 답변하는 데만 써요.</p>
 
-<h2>8. 사용자의 권리</h2>
+<h2>9. 사용자의 권리</h2>
 <p>재료 기록은 앱에서 바로 보고, 고치고, 지울 수 있어요. Google이 수집한 광고 정보는 추적 허용 끄기, "광고 개인정보 설정", Google의 안내로 거부하거나 삭제를 요청할 수 있어요. 궁금한 점은 아래 연락처로 문의해 주세요.</p>
 
-<h2>9. 개인정보 보호책임자</h2>
-<p>FoodDday 개발자<br>이메일: <a id="contact" href="mailto:yms2109@gmail.com">yms2109@gmail.com</a></p>
+<h2>10. 개인정보 보호책임자</h2>
+<p>FoodDday 개발자<br>이메일: <a id="contact" href="mailto:lululalamm.apps@gmail.com">lululalamm.apps@gmail.com</a></p>
 
-<h2>10. 바뀌는 경우</h2>
+<h2>11. 바뀌는 경우</h2>
 <p>이 방침이 바뀌면 이 페이지에 시행일과 함께 알려 드려요.</p>
-<p class="small">바뀐 내용: 2026년 12월 5일 국외 이전, 보관과 파기, 사용자의 권리, 보호책임자 항목을 더하고, 앱 내 구매 설명을 지금 상태에 맞춰 고침. 처음 시행 2026년 12월 3일. 2026년 12월 7일 영어와 일본어 안내를 더함 (내용은 같음).</p>
+<p class="small">바뀐 내용: 2026년 12월 5일 국외 이전, 보관과 파기, 사용자의 권리, 보호책임자 항목을 더하고, 앱 내 구매 설명을 지금 상태에 맞춰 고침. 처음 시행 2026년 12월 3일. 2026년 12월 7일 영어와 일본어 안내를 더함 (내용은 같음). 2026년 12월 14일 카메라와 바코드 찾기(Open Food Facts 국외 이전)를 더하고 문의 메일을 바꿈.</p>
 </section>
 
 <section id="en" lang="en">
 <h1>FoodDday Privacy Policy</h1>
-<p>Effective date: December 5, 2026</p>
+<p>Effective date: December 14, 2026</p>
 
-<div class="box">FoodDday stores your food items and records only on your device. The developer never receives or keeps your food data. To show ads, Google collects some information directly through its ads SDK.</div>
+<div class="box">FoodDday stores your food items and records only on your device. The developer never receives or keeps your food data. To show ads, Google collects some information directly through its ads SDK. When you look up a product by barcode, the barcode number is sent to Open Food Facts only if the product isn't in the list built into the app.</div>
 
 <h2>1. Information the app stores</h2>
 <p>Item names, storage sections, dates, quantities, notes, eaten and thrown-out records, app settings and icons you draw are stored only on your device (in the app's storage). Backup files are created only on your device or in a location you choose (for example, iCloud Drive). Nothing is sent to the developer's servers. There is no sign-up or login.</p>
 
-<h2>2. Ads and the ads SDK</h2>
+<h2>2. Camera and barcode lookup</h2>
+<p>When adding an item, you can use the camera to read a barcode or the text on a package. The camera view and the text it reads are processed only on your device; no photos are saved or sent. You can turn off camera access at any time in iOS Settings and still type names and barcode numbers yourself.</p>
+<p>When you scan a barcode, the app first looks in the product list built into the app (public data from Korea's Ministry of Food and Drug Safety) and in barcodes remembered on your device. Only if the product isn't there, the barcode number is sent to Open Food Facts (an open food database) to get the product name and category. Nothing other than the barcode number is sent—no food records or account information. Product information found this way is remembered only on your device.</p>
+
+<h2>3. Ads and the ads SDK</h2>
 <p>FoodDday is free and shows ads through Google AdMob (Google Mobile Ads SDK). To show ads and measure their performance, Google may directly collect device identifiers, approximate location (estimated from your IP address), interactions with ads and diagnostic information. The developer does not receive this information and only sees ad statistics that cannot identify you.</p>
 <p>The advertising identifier (IDFA) is used only if you choose "Allow" when asked about tracking. If you don't allow it, you will see non-personalized ads, and every feature of the app still works.</p>
 <p>You can read how Google handles data in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. In regions where consent is required by law, such as the United Kingdom, the app shows an ad consent form, and you can change your choice at any time in Settings &gt; "Ad privacy settings".</p>
 
-<h2>3. International transfer of personal information</h2>
+<h2>4. International transfer of personal information</h2>
 <p>When ads are shown, the following information is transferred abroad.</p>
 <table>
 <tr><th>Recipient</th><td>Google LLC (contact: see the contact information in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>)</td></tr>
@@ -96,45 +114,59 @@
 <tr><th>Retention</th><td>As described in the Google Privacy Policy</td></tr>
 <tr><th>How to opt out, and what happens</th><td>If you don't allow tracking, or turn it off in iOS Settings, the advertising identifier is not sent. In regions where consent is required, you can refuse in "Ad privacy settings". Even if you refuse, non-personalized ads are shown and all app features remain available.</td></tr>
 </table>
+<p>When you look up a product by barcode (only if it isn't in the built-in list), the following information is transferred abroad.</p>
+<table>
+<tr><th>Recipient</th><td>Open Food Facts (<a href="https://world.openfoodfacts.org/privacy">Open Food Facts privacy policy</a>)</td></tr>
+<tr><th>Country</th><td>France</td></tr>
+<tr><th>When and how</th><td>Sent over the internet when you scan a barcode that isn't in the built-in list</td></tr>
+<tr><th>Items</th><td>Barcode number, and the IP address needed for internet communication</td></tr>
+<tr><th>Purpose</th><td>Finding the product name and category</td></tr>
+<tr><th>Retention</th><td>As described in the Open Food Facts privacy policy</td></tr>
+<tr><th>How to opt out, and what happens</th><td>Nothing is sent if you don't scan barcodes, or add items by package text or by typing. All app features remain available.</td></tr>
+</table>
 
-<h2>4. In-app purchases</h2>
+<h2>5. In-app purchases</h2>
 <p>There are currently no items for sale in the app. If any are added, they will be processed through Apple's App Store payment system, and this policy will be updated.</p>
 
-<h2>5. Notifications and permissions</h2>
+<h2>6. Notifications and permissions</h2>
 <p>Notifications are local notifications scheduled on your device. You can change notification and tracking permissions at any time in iOS Settings (tracking: Settings &gt; Privacy &amp; Security &gt; Tracking).</p>
 
-<h2>6. Children</h2>
+<h2>7. Children</h2>
 <p>FoodDday is not directed at children and does not knowingly collect personal information from children.</p>
 
-<h2>7. Retention and deletion</h2>
+<h2>8. Retention and deletion</h2>
 <p>App data stays only on your device, so the developer has no information to keep or delete. Deleting the app removes all data stored on your device, and you can delete any backup files you created yourself. Information received through contact emails is used only to reply.</p>
 
-<h2>8. Your rights</h2>
+<h2>9. Your rights</h2>
 <p>You can view, edit and delete your food records directly in the app. For ad information collected by Google, you can opt out or request deletion by turning off tracking, using "Ad privacy settings", or following Google's instructions. If you have any questions, please contact us below.</p>
 
-<h2>9. Contact</h2>
-<p>FoodDday developer<br>Email: <a href="mailto:yms2109@gmail.com">yms2109@gmail.com</a> (English and Japanese are welcome)</p>
+<h2>10. Contact</h2>
+<p>FoodDday developer<br>Email: <a href="mailto:lululalamm.apps@gmail.com">lululalamm.apps@gmail.com</a> (English and Japanese are welcome)</p>
 
-<h2>10. Changes</h2>
+<h2>11. Changes</h2>
 <p>If this policy changes, we will post the update on this page with a new effective date.</p>
-<p class="small">The Korean version is the original. English and Japanese versions were added on December 7, 2026 with the same content.</p>
+<p class="small">The Korean version is the original. English and Japanese versions were added on December 7, 2026 with the same content. On December 14, 2026, camera and barcode lookup (transfer to Open Food Facts) were added and the contact email was changed.</p>
 </section>
 
 <section id="ja" lang="ja">
 <h1>FoodDday プライバシーポリシー</h1>
-<p>施行日: 2026年12月5日</p>
+<p>施行日: 2026年12月14日</p>
 
-<div class="box">FoodDdayは、冷蔵庫の食材と記録をお使いの端末の中だけに保存します。開発者が食材のデータを受け取ったり保管したりすることはありません。広告を表示するため、Googleが広告SDKを通じて一部の情報を直接収集します。</div>
+<div class="box">FoodDdayは、冷蔵庫の食材と記録をお使いの端末の中だけに保存します。開発者が食材のデータを受け取ったり保管したりすることはありません。広告を表示するため、Googleが広告SDKを通じて一部の情報を直接収集します。バーコードで商品を探すときは、アプリに入っている商品リストにない場合にだけ、バーコード番号をOpen Food Factsに送信します。</div>
 
 <h2>1. アプリが保存する情報</h2>
 <p>食材の名前、保存場所、日付、個数、メモ、食べた記録と捨てた記録、アプリの設定、自分で描いたアイコンは、端末の中(アプリの保存領域)だけに保存されます。バックアップファイルも端末の中か、ご自身で選んだ場所(例: iCloud Drive)にだけ作られます。開発者のサーバーには送信しません。会員登録やログインもありません。</p>
 
-<h2>2. 広告と広告SDK</h2>
+<h2>2. カメラとバーコード検索</h2>
+<p>食材を追加するとき、カメラでバーコードやパッケージの文字を読み取れます。カメラの映像と読み取った文字は端末の中だけで処理し、写真を保存したり送信したりしません。カメラの許可はiOSの設定でいつでもオフにでき、オフにしても名前やバーコード番号を直接入力して使えます。</p>
+<p>バーコードを読み取ると、まずアプリに入っている商品リスト(韓国食品医薬品安全処の公共データ)と端末に覚えたバーコードから探します。そこにない商品だけ、バーコード番号をOpen Food Facts(公開の食品データベース)に送信して商品名と分類を受け取ります。バーコード番号のほかに、食材の記録やアカウント情報は送信しません。見つかった商品情報は端末の中だけに覚えます。</p>
+
+<h2>3. 広告と広告SDK</h2>
 <p>FoodDdayは無料でお使いいただく代わりに、Google AdMob(Google Mobile Ads SDK)で広告を表示します。広告の表示と効果測定のため、Googleが端末識別子、おおよその位置(IPアドレスから推定)、広告とのやり取り、診断情報を直接収集する場合があります。開発者はこれらの情報を受け取らず、個人を特定できない広告の統計だけを確認します。</p>
 <p>広告識別子(IDFA)は、トラッキングの許可を求められたときに「許可」を選んだ場合にだけ使われます。許可しない場合はパーソナライズされていない広告が表示され、アプリのすべての機能はそのまま使えます。</p>
 <p>Googleのデータの取り扱いは、<a href="https://policies.google.com/technologies/partner-sites">Googleのサービスを使用するサイトやアプリから収集した情報のGoogleによる使用</a>と<a href="https://policies.google.com/privacy">Googleプライバシーポリシー</a>でご確認いただけます。イギリスなど法律で同意が必要な地域では、アプリが広告の同意画面を表示し、設定の「広告のプライバシー設定」からいつでも変更できます。</p>
 
-<h2>3. 個人情報の国外移転</h2>
+<h2>4. 個人情報の国外移転</h2>
 <p>広告を表示する過程で、次の情報が国外に送信されます。</p>
 <table>
 <tr><th>受け取る者</th><td>Google LLC(お問い合わせ: <a href="https://policies.google.com/privacy">Googleプライバシーポリシー</a>のお問い合わせ案内)</td></tr>
@@ -145,28 +177,38 @@
 <tr><th>保存期間</th><td>Googleプライバシーポリシーに従います</td></tr>
 <tr><th>拒否の方法と影響</th><td>トラッキングを許可しないか、iOSの設定でオフにすると、広告識別子は送信されません。同意が必要な地域では「広告のプライバシー設定」で拒否できます。拒否しても一般の広告は表示され、アプリの機能はすべて使えます。</td></tr>
 </table>
+<p>バーコードで商品を探すとき(アプリ内のリストにない場合のみ)、次の情報が国外に送信されます。</p>
+<table>
+<tr><th>受け取る者</th><td>Open Food Facts(<a href="https://world.openfoodfacts.org/privacy">Open Food Factsプライバシーポリシー</a>)</td></tr>
+<tr><th>国</th><td>フランス</td></tr>
+<tr><th>送信する時期と方法</th><td>読み取ったバーコードがアプリ内のリストにないときにインターネットで送信</td></tr>
+<tr><th>項目</th><td>バーコード番号、インターネット通信に必要なIPアドレス</td></tr>
+<tr><th>目的</th><td>商品名と分類の検索</td></tr>
+<tr><th>保存期間</th><td>Open Food Factsプライバシーポリシーに従います</td></tr>
+<tr><th>拒否の方法と影響</th><td>バーコードの読み取りを使わないか、パッケージの文字の読み取りや直接入力で追加すれば送信しません。アプリの機能はすべて使えます。</td></tr>
+</table>
 
-<h2>4. アプリ内課金</h2>
+<h2>5. アプリ内課金</h2>
 <p>現在、アプリ内で販売している商品はありません。今後追加する場合はAppleのApp Store決済で処理し、このポリシーでお知らせします。</p>
 
-<h2>5. 通知と権限</h2>
+<h2>6. 通知と権限</h2>
 <p>通知は端末の中で予約されるローカル通知です。通知とトラッキングの許可は、iOSの設定でいつでも変更できます(トラッキング: 設定 &gt; プライバシーとセキュリティ &gt; トラッキング)。</p>
 
-<h2>6. 子ども</h2>
+<h2>7. 子ども</h2>
 <p>FoodDdayは子どもを対象としておらず、子どもの個人情報を意図的に収集することはありません。</p>
 
-<h2>7. 保存期間と削除</h2>
+<h2>8. 保存期間と削除</h2>
 <p>アプリのデータは端末の中だけにあるため、開発者が保管したり削除したりする情報はありません。アプリを削除すると端末に保存されたデータはすべて一緒に消え、ご自身で作ったバックアップファイルはご自身で削除できます。お問い合わせメールで受け取った情報は、返信のためだけに使います。</p>
 
-<h2>8. 利用者の権利</h2>
+<h2>9. 利用者の権利</h2>
 <p>食材の記録はアプリで直接確認、修正、削除できます。Googleが収集した広告の情報は、トラッキングをオフにする、「広告のプライバシー設定」を使う、Googleの案内に従うことで、拒否や削除の依頼ができます。ご不明な点は下記の連絡先までお問い合わせください。</p>
 
-<h2>9. お問い合わせ</h2>
-<p>FoodDday 開発者<br>メール: <a href="mailto:yms2109@gmail.com">yms2109@gmail.com</a>(日本語でのお問い合わせも大丈夫です)</p>
+<h2>10. お問い合わせ</h2>
+<p>FoodDday 開発者<br>メール: <a href="mailto:lululalamm.apps@gmail.com">lululalamm.apps@gmail.com</a>(日本語でのお問い合わせも大丈夫です)</p>
 
-<h2>10. 変更について</h2>
+<h2>11. 変更について</h2>
 <p>このポリシーを変更する場合は、このページで施行日とともにお知らせします。</p>
-<p class="small">韓国語版が原文です。英語版と日本語版は2026年12月7日に同じ内容で追加しました。</p>
+<p class="small">韓国語版が原文です。英語版と日本語版は2026年12月7日に同じ内容で追加しました。2026年12月14日にカメラとバーコード検索(Open Food Factsへの国外移転)を追加し、お問い合わせメールを変更しました。</p>
 </section>
 </main>
 <script>
